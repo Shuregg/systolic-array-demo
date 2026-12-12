@@ -1,0 +1,6 @@
+select_coverage -all
+select_functional
+set_branch_scoring
+set_expr_scoring -all
+set_statement_scoring
+set_toggle_scoring -sv_enum enable_mda -sv_mda 16
